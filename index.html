@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- header -->
+    <header class="header">
+      <div class="container header-content">
+        <h1 class="logo">My Website</h1>
+        <img src="Capture.png" alt="Logo Buy App" height="100" width="100" />
+        <nav>
+          <a href="index.html">Trang Chủ</a>
+          <a href="products.html">Sản Phẩm</a>
+          <div class="filte-area">
+            <input type="text" id="search" placeholder="Tìm kiếm" />
+          </div>
+          <a href="cart.html">Giỏ Hàng</a>: <span id="cart-count">0</span>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Banner -->
+    <section class="banner" id="home">
+      <div class="container">
+        <h2>Welcome</h2>
+        <button onclick="window.location.href = 'products.html'">
+          Xem Sản Phẩm
+        </button>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <main class="container">
+      <selection id="products">
+        <h2 class="section-title">Các Sản Phẩm</h2>
+      </selection>
+
+      <a href="products.html">
+        <img src="Capture.png" alt="Logo Buy App" height="100" width="100" />
+      </a>
+
+      <button>Xem Thêm</button>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+header {
+  background: #222;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 15px;
+}
+
+main {
+  text-align: center;
+  margin-top: 100px;
+}
+
+h2 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #1900ff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin-top: 25px;
+  cursor: pointer;
+  border-radius: 5px;
+} */
