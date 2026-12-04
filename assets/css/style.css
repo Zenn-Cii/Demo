@@ -1,4 +1,4 @@
-/* * {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -10,10 +10,27 @@ body {
 }
 
 header {
-  background: #222;
+  background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/banner-boots_2000x.jpg?v=1614819012%22%20alt=%22%22%20class=%22image__fallback");
   color: white;
-  padding: 25px;
+  padding: 500px;
   text-align: center;
+}
+
+.container {
+  text-align: center;
+}
+
+.logo {
+  text-align: left;
+  align-items: flex-start;
+}
+
+.header-content {
+  text-align: left;
+}
+
+.filter-area {
+  text-align: right;
 }
 
 nav {
@@ -28,7 +45,7 @@ nav a {
 
 main {
   text-align: center;
-  margin-top: 100px;
+  margin-top: 50px;
 }
 
 h2 {
@@ -40,8 +57,19 @@ button {
   background: #1900ff;
   color: white;
   border: none;
-  padding: 12px 25px;
-  margin-top: 25px;
+  padding: 5px 15px;
+  margin-top: 15px;
   cursor: pointer;
   border-radius: 5px;
-} */
+}
+
+.box {
+  width: flex;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1px;
+  border: 1px dotted #ccc;
+}
+.box > * {
+  flex: 1;
+}

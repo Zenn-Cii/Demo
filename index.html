@@ -4,46 +4,93 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
     <!-- header -->
     <header class="header">
-      <div class="container header-content">
+      <div class="header-content">
         <h1 class="logo">My Website</h1>
-        <img src="Capture.png" alt="Logo Buy App" height="100" width="100" />
         <nav>
           <a href="index.html">Trang Chủ</a>
           <a href="products.html">Sản Phẩm</a>
-          <div class="filte-area">
-            <input type="text" id="search" placeholder="Tìm kiếm" />
-          </div>
-          <a href="cart.html">Giỏ Hàng</a>: <span id="cart-count">0</span>
         </nav>
       </div>
+      <div class="filter-area">
+        <input type="text" id="search" placeholder="Tìm kiếm" />
+        <button id="search-button">Tìm</button>
+        <a href="cart.html">Giỏ Hàng:<span id="count">0</span></a>
+      </div>
+      <!-- <img
+        src="assets/images/banner1.jpg"
+        alt="Banner"
+        height="100%"
+        width="100%"
+      /> -->
     </header>
 
     <!-- Banner -->
     <section class="banner" id="home">
       <div class="container">
-        <h2>Welcome</h2>
-        <button onclick="window.location.href = 'products.html'">
-          Xem Sản Phẩm
-        </button>
+        <h2>Explore the latest</h2>
+        <p>
+          Get outside and gear up for the season. Whether you're planning a
+          family camping trip or hitting the trails solo, we've got you covered
+          with everything you'll need for good times and adventures ahead.
+        </p>
+        <div class="box">
+          <div>
+            <a href="products.html">
+              <img src="assets/images/clothing.jpg" />
+            </a>
+          </div>
+          <div>
+            <a href="products.html">
+              <img src="assets/images/cookware.jpg" />
+            </a>
+          </div>
+          <div>
+            <a href="products.html">
+              <img src="assets/images/tents.jpg" />
+            </a>
+          </div>
+        </div>
+        <h2>CONNECT WITH US</h2>
+        <p>Be the first to hear about new products and community events.</p>
+        <form action="connect">
+          <input type="email" placeholder="Email address" />
+          <button>Sign Up</button>
+        </form>
       </div>
     </section>
 
     <!-- Products -->
-    <main class="container">
+    <main class="banner-2">
       <selection id="products">
-        <h2 class="section-title">Các Sản Phẩm</h2>
+        <h2 class="section-title">GET A GOOD NIGHT'S SLEEP</h2>
+        <div class="box">
+          <div>
+            <a href="products.html">
+              <img src="assets/images/sleep1.jpg" />
+            </a>
+          </div>
+          <div>
+            <a href="products.html">
+              <img src="assets/images/sleep2.jpg" />
+            </a>
+          </div>
+          <div>
+            <a href="products.html">
+              <img src="assets/images/sleep3.jpg" />
+            </a>
+          </div>
+          <div>
+            <a href="products.html">
+              <img src="assets/images/sleep4.jpg" />
+            </a>
+          </div>
+        </div>
       </selection>
-
-      <a href="products.html">
-        <img src="Capture.png" alt="Logo Buy App" height="100" width="100" />
-      </a>
-
-      <button>Xem Thêm</button>
     </main>
   </body>
 </html>
