@@ -1,3 +1,51 @@
+:root {
+  /* 1. WIDTH - CHIỀU RỘNG */
+
+  --width-page: 1183px; /* Chiều rộng body và website */
+  --width-logo: 100px;
+  --width-full: 100%; /* Chiều rộng bằng phần tử cha */
+  --width-box: 420px; /* Chiều rộng tối đa box4 */
+  --width-input-email: 250px; /* Chiều rộng email */
+
+  /* 2. HEIGHT - CHIỀU CAO */
+
+  --height-hero: 800px; /* Chiều cao các banner Parallax */
+  --height-banner: 400px; /* Chiều cao banner4 */
+  --height-full: 100%; /* Chiều cao bằng phần tử cha */
+  --height-input-email: 40px; /* Chiều cao email */
+
+  /* 3. COLOR - MÀU SẮC */
+
+  --color-white: #ffffff; /* Màu chữ header, h1, background body, box4 */
+  --color-black: #000000; /* Màu chữ h2, h3, parallax-lastmid */
+  --color-green: #0a5a15; /* Màu nền button */
+  --color-gray: #949393; /* Màu đường viền box, box2 */
+  --color-cream: #ebe7ce;
+
+  /* 4. FONT - PHÔNG CHỮ */
+
+  --font-family-main: Arial, sans-serif; /* Phông chữ body */
+  --font-size-main: 20px; /* Cỡ chữ header, parallax, container */
+  --font-size-button: 16px; /* Cỡ chữ button */
+
+  /* 5. SPACING - KHOẢNG CÁCH */
+
+  --spacing-1: 1px; /* Gap box, box2, box3 */
+  --spacing-gap: 10px; /* Gap header-content */
+  --spacing-15: 15px; /* Margin nav, container, button */
+  --spacing-top: 20px; /* Top header, header-content, filter-area, heading */
+  --spacing-button: 25px; /* Padding ngang button */
+  --spacing-n-box4: 42px; /* Padding ngang box4 */
+  --spacing-50: 50px; /* Margin-top main */
+  --spacing-d-box4: 78px; /* Padding dọc box4 */
+  --spacing-80: 80px; /* Margin-top âm parallax-hero */
+
+  /* 6. BORDER - ĐƯỜNG VIỀN */
+
+  --border-radius: 5px; /* Bo góc button */
+  --border-dotted: 1px dotted var(--color-gray); /* Viền box, box2 */
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -5,40 +53,114 @@
 }
 
 body {
-  width: 1183px;
-  font-family: Arial, sans-serif;
-  background: #ffffff;
+  width: var(--width-page);
+  margin-left: auto;
+  margin-right: auto;
+  font-family: var(--font-family-main);
+  background: var(--color-white);
+  position: relative;
 }
 
 header {
   display: flex;
   justify-content: space-between;
-  color: rgb(255, 255, 255);
-  font-size: 20px;
+  align-items: center;
+  color: var(--color-white);
+  font-size: var(--font-size-main);
   position: sticky;
-  top: 20px;
+  top: 0;
+  width: var(--width-full);
+  height: 80px;
+  padding: 0 40px;
+  z-index: 1000;
+  background: transparent;
+}
+
+.header-content {
+  display: flex;
+  width: auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-gap);
+  flex: 1;
+}
+
+.header-content img {
+  width: 80px;
+  height: auto;
+  max-height: 60px;
+  object-fit: contain;
+  display: block;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin: 0 auto;
+}
+
+.nav-menu .a {
+  color: var(--color-white);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.nav-menu .a:hover {
+  opacity: 0.7;
+}
+
+.filter-area {
+  text-align: right;
+  position: static;
+  display: flex;
+  align-items: center;
+}
+
+.filter-area .nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.filter-area .a {
+  color: var(--color-white);
+  text-decoration: none;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.filter-area button {
+  margin-top: 0;
 }
 
 .parallax-hero {
-  width: 1183px;
-  .parallax {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: right;
-    height: 100%;
-    font-size: 20px;
-  }
+  width: var(--width-full);
   margin-top: -80px;
   display: flex;
-  justify-content: right;
-  background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/banner-boots_2000x.jpg?v=1614819012%22%20alt=%22%22%20class=%22image__fallback");
-  height: 800px;
+  justify-content: flex-end;
+  align-items: center;
+  background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/banner-boots_2000x.jpg?v=1614819012");
+  height: var(--height-hero);
   background-attachment: fixed;
-  background-position: center;
+  background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
+  .parallax {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    text-align: right;
+    width: 50%;
+    height: var(--height-full);
+    padding-right: 50px;
+    font-size: var(--font-size-main);
+  }
 }
+
 .parallax-mid {
   .banner2 {
     display: flex;
@@ -46,16 +168,17 @@ header {
     justify-content: center;
     align-items: center;
     text-align: center;
-    height: 100%;
+    height: var(--height-full);
   }
   background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/noah-silliman-01Qqkfz-ck8-unsplash_2048x.jpg?v=1614818814");
-  height: 800px;
+  height: var(--height-hero);
   background-attachment: fixed;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  color: white;
+  color: var(--color-white);
 }
+
 .parallax-lastmid {
   .banner3 {
     display: flex;
@@ -63,109 +186,171 @@ header {
     justify-content: center;
     align-items: center;
     text-align: center;
-    height: 100%;
+    height: var(--height-full);
   }
+
+  width: var(--width-full);
   background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/aerial-photography-of-a-mountain-640809_2000x.jpg?v=1614818816");
-  width: 1183px;
+
   background-attachment: fixed;
-  height: 800px;
-  width: flex;
+  height: var(--height-hero);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  color: black;
+  color: var(--color-black);
 }
 
-.header-content {
+.banner4 {
   display: flex;
-  /* text-align: left; */
+  background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/white-car-traveling-near-trees-during-daytime-24698_1200x.jpg?v=1614818519");
+  height: var(--height-banner);
+  background-position: center;
+  background-size: cover;
   align-items: center;
-  gap: 10px;
-  position: sticky;
-  top: 20px;
-}
-
-.filter-area {
-  text-align: right;
-  position: sticky;
-  top: 20px;
+  .box4 {
+    width: var(--width-full);
+    max-width: var(--width-box);
+    background-color: var(--color-white);
+    padding: var(--spacing-n-box4) var(--spacing-d-box4);
+  }
 }
 
 .container {
   text-align: center;
-  font-size: 20px;
-  margin-top: 15px;
+  font-size: var(--font-size-main);
+  margin-top: var(--spacing-15);
 }
 
 .logo {
   text-align: left;
 }
 
-.nav {
-  margin-top: 15px;
+.nav menu {
+  margin-top: var(--spacing-15);
+
   .a {
-    color: white;
+    color: var(--color-white);
     text-decoration: none;
-    margin: 15px;
+    margin: var(--spacing-15);
   }
+}
+
+.nav input[type="email"] {
+  width: var(--width-input-email);
+  height: var(--height-input-email);
+  padding: 10px;
+  font-size: var(--font-size-button);
 }
 
 main {
   text-align: center;
-  margin-top: 50px;
+  margin-top: var(--spacing-50);
 }
 
 h1 {
-  color: #ffffff;
-  margin-bottom: 20px;
+  color: var(--color-white);
+  margin-bottom: var(--spacing-top);
 }
+
 h2 {
-  color: black;
+  color: var(--color-black);
   text-decoration: none;
-  margin-bottom: 20px;
+  margin-bottom: var(--spacing-top);
 }
+
 h3 {
-  color: black;
+  color: var(--color-black);
   text-decoration: none;
-  margin-bottom: 20px;
+  margin-bottom: var(--spacing-top);
 }
 
 button {
-  background: #0a5a15;
-  color: white;
+  background: var(--color-green);
+  color: var(--color-white);
   border: none;
-  padding: 15px 25px;
-  margin-top: 15px;
+  padding: var(--spacing-15) var(--spacing-button);
+  margin-top: var(--spacing-15);
   cursor: pointer;
-  border-radius: 5px;
-  font-size: 16px;
+  border-radius: var(--border-radius);
+  font-size: var(--font-size-button);
 }
 
 .box {
   display: flex;
-  column-gap: 1px;
-  border: 1px dotted #ccc;
+  object-fit: cover;
+  column-gap: var(--spacing-1);
+  border: var(--border-dotted);
 }
+
 .box > * {
-  flex: 1;
+  flex: 0.5;
+  min-width: 0;
+  text-align: center;
 }
+
+.box img {
+  display: block;
+  width: 100%;
+}
+
+.box p {
+  margin-top: 12px;
+  font-size: var(--spacing-top);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
 .box2 {
-  width: flex;
+  width: var(--width-full);
   display: flex;
   flex-wrap: wrap;
-  column-gap: 1px;
-  border: 1px dotted #ccc;
+  column-gap: var(--spacing-1);
+  border: var(--border-dotted);
 }
+
 .box2 > * {
   flex: 0.5;
 }
-.box3 {
-  width: flex;
-  display: flex;
-  /* flex-wrap: wrap; */
-  column-gap: 1px;
-  /* border: 1px dotted #ccc; */
+
+.box2 img {
+  display: block;
+  width: 100%;
 }
+
+.box2 p {
+  margin-top: 12px;
+  font-size: var(--spacing-top);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.box3 {
+  width: var(--width-full);
+  display: flex;
+  column-gap: var(--spacing-1);
+}
+
 .box3 > * {
-  flex: 0.1;
+  flex: 0.5;
+  min-width: 0;
+  text-align: center;
+}
+
+.box3 img {
+  display: block;
+  width: 100%;
+}
+
+.box3 p {
+  margin-top: 12px;
+  font-size: var(--spacing-top);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.connect {
+  background-color: var(--color-cream);
+  width: var(--width-full);
+  text-align: center;
+  padding: 45px 20px 60px;
 }
