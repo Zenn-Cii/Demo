@@ -5,42 +5,109 @@
 }
 
 body {
+  width: 1183px;
   font-family: Arial, sans-serif;
-  background: #f4f4f4;
+  background: #ffffff;
 }
 
 header {
+  display: flex;
+  justify-content: space-between;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  position: sticky;
+  top: 20px;
+}
+
+.parallax-hero {
+  width: 1183px;
+  .parallax {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: right;
+    height: 100%;
+    font-size: 20px;
+  }
+  margin-top: -80px;
+  display: flex;
+  justify-content: right;
   background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/banner-boots_2000x.jpg?v=1614819012%22%20alt=%22%22%20class=%22image__fallback");
+  height: 800px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.parallax-mid {
+  .banner2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+  }
+  background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/noah-silliman-01Qqkfz-ck8-unsplash_2048x.jpg?v=1614818814");
+  height: 800px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
   color: white;
-  padding: 500px;
-  text-align: center;
 }
-
-.container {
-  text-align: center;
-}
-
-.logo {
-  text-align: left;
-  align-items: flex-start;
+.parallax-lastmid {
+  .banner3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+  }
+  background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/aerial-photography-of-a-mountain-640809_2000x.jpg?v=1614818816");
+  width: 1183px;
+  background-attachment: fixed;
+  height: 800px;
+  width: flex;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: black;
 }
 
 .header-content {
-  text-align: left;
+  display: flex;
+  /* text-align: left; */
+  align-items: center;
+  gap: 10px;
+  position: sticky;
+  top: 20px;
 }
 
 .filter-area {
   text-align: right;
+  position: sticky;
+  top: 20px;
 }
 
-nav {
+.container {
+  text-align: center;
+  font-size: 20px;
   margin-top: 15px;
 }
 
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 15px;
+.logo {
+  text-align: left;
+}
+
+.nav {
+  margin-top: 15px;
+  .a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+  }
 }
 
 main {
@@ -48,28 +115,57 @@ main {
   margin-top: 50px;
 }
 
+h1 {
+  color: #ffffff;
+  margin-bottom: 20px;
+}
 h2 {
-  color: #222;
+  color: black;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+h3 {
+  color: black;
+  text-decoration: none;
   margin-bottom: 20px;
 }
 
 button {
-  background: #1900ff;
+  background: #0a5a15;
   color: white;
   border: none;
-  padding: 5px 15px;
+  padding: 15px 25px;
   margin-top: 15px;
   cursor: pointer;
   border-radius: 5px;
+  font-size: 16px;
 }
 
 .box {
+  display: flex;
+  column-gap: 1px;
+  border: 1px dotted #ccc;
+}
+.box > * {
+  flex: 1;
+}
+.box2 {
   width: flex;
   display: flex;
   flex-wrap: wrap;
   column-gap: 1px;
   border: 1px dotted #ccc;
 }
-.box > * {
-  flex: 1;
+.box2 > * {
+  flex: 0.5;
+}
+.box3 {
+  width: flex;
+  display: flex;
+  /* flex-wrap: wrap; */
+  column-gap: 1px;
+  /* border: 1px dotted #ccc; */
+}
+.box3 > * {
+  flex: 0.1;
 }

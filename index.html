@@ -10,29 +10,31 @@
     <!-- header -->
     <header class="header">
       <div class="header-content">
-        <h1 class="logo">My Website</h1>
-        <nav>
-          <a href="index.html">Trang Chủ</a>
-          <a href="products.html">Sản Phẩm</a>
+        <h1 class="logo">Parallax</h1>
+        <nav class="nav">
+          <a href="index.html" class="a">Trang Chủ</a>
+          <a href="products.html" class="a">Sản Phẩm</a>
         </nav>
       </div>
       <div class="filter-area">
-        <input type="text" id="search" placeholder="Tìm kiếm" />
-        <button id="search-button">Tìm</button>
-        <a href="cart.html">Giỏ Hàng:<span id="count">0</span></a>
+        <nav class="nav">
+          <input type="text" id="search" placeholder="Tìm kiếm" />
+          <button id="search-button">Tìm</button>
+          <a href="cart.html" class="a">Giỏ Hàng:<span id="count">0</span></a>
+        </nav>
       </div>
-      <!-- <img
-        src="assets/images/banner1.jpg"
-        alt="Banner"
-        height="100%"
-        width="100%"
-      /> -->
     </header>
+    <!-- parallax -->
+    <section class="parallax-hero">
+      <div class="parallax">
+        <h1><b>SET FOOT ON A NEW ADVENTURE</b></h1>
+      </div>
+    </section>
 
     <!-- Banner -->
     <section class="banner" id="home">
       <div class="container">
-        <h2>Explore the latest</h2>
+        <h2><b>Explore the latest</b></h2>
         <p>
           Get outside and gear up for the season. Whether you're planning a
           family camping trip or hitting the trails solo, we've got you covered
@@ -40,57 +42,100 @@
         </p>
         <div class="box">
           <div>
-            <a href="products.html">
-              <img src="assets/images/clothing.jpg" />
-            </a>
+            <a href="products.html"><img src="assets/images/clothing.jpg" /></a
+            ><b><p>CLOTHING</p></b>
           </div>
           <div>
-            <a href="products.html">
-              <img src="assets/images/cookware.jpg" />
-            </a>
+            <a href="products.html"><img src="assets/images/cookware.jpg" /></a
+            ><b><p>COOKWARE</p></b>
           </div>
           <div>
-            <a href="products.html">
-              <img src="assets/images/tents.jpg" />
-            </a>
+            <a href="products.html"><img src="assets/images/tents.jpg" /></a
+            ><b><p>TENTS</p></b>
           </div>
         </div>
-        <h2>CONNECT WITH US</h2>
+        <h2><b>CONNECT WITH US</b></h2>
         <p>Be the first to hear about new products and community events.</p>
-        <form action="connect">
-          <input type="email" placeholder="Email address" />
-          <button>Sign Up</button>
-        </form>
+        <nav class="nav">
+          <form action="connect">
+            <input type="email" placeholder="Email address" />
+            <button>Sign Up</button>
+          </form>
+        </nav>
+
+        <section class="parallax-mid">
+          <div class="banner2">
+            <h1><b>GET YOURSELF PREPARED</b></h1>
+            <p>see your latest offerings for camping and hiking supplies.</p>
+            <nav class="nav">
+              <button>
+                <b
+                  ><a href="products.html" class="a"
+                    >SHOP CAMPING EQUIPMENT</a
+                  ></b
+                >
+              </button>
+            </nav>
+          </div>
+        </section>
+
+        <h2 class="title">
+          <a href="products.html"><b>GET A GOOD NIGHT'S SLEEP</b></a>
+        </h2>
+        <div class="box2">
+          <div>
+            <a href="products.html"><img src="assets/images/sleep1.jpg" /></a
+            ><br />Sea to Summit Flame II<br />$300.00
+          </div>
+          <div>
+            <a href="products.html"> <img src="assets/images/sleep2.jpg" /></a>
+            <br />Sea to Summit Flame I<br />Sold Out
+          </div>
+          <div>
+            <a href="products.html"> <img src="assets/images/sleep3.jpg" /> </a
+            ><br />Sea to Summit Ascent III<br />$450.00
+          </div>
+          <div>
+            <a href="products.html"> <img src="assets/images/sleep4.jpg" /> </a
+            ><br />Sea to Summit Altitude II<br />$400.00
+          </div>
+        </div>
       </div>
+      <section class="parallax-lastmid">
+        <div class="banner3">
+          <h1><b>FIND THE RIGHT LEVEL OF COMFORT AND FUNCTIONALITY</b></h1>
+          <nav class="nav">
+            <button>
+              <b><a href="products.html" class="a">SHOP OUTDOOR APPAREL</a></b>
+            </button>
+          </nav>
+        </div>
+        <div class="container">
+          <h3>
+            <b><a href="products.html">LATEST STORIES</a></b>
+          </h3>
+          <div class="box3">
+            <div>
+              <a href="products.html"><img src="assets/images/phto1.jpg" /></a
+              ><br /><b>OUR HIKING AND CAMPING TIPS</b><br />june 03,2020
+            </div>
+            <div>
+              <a href="products.html"><img src="assets/images/phto2.jpg" /></a>
+              <br /><b>INTRODUCING GEAR RENTALS</b><br />june 03,2020
+            </div>
+            <div>
+              <a href="products.html"><img src="assets/images/phto3.jpg" /> </a
+              ><br /><b>7 WAYS TO ROCK CAMFIRE COOKING</b><br />june 03,2020
+            </div>
+          </div>
+          <div class="box4"></div>
+        </div>
+      </section>
     </section>
 
     <!-- Products -->
     <main class="banner-2">
-      <selection id="products">
-        <h2 class="section-title">GET A GOOD NIGHT'S SLEEP</h2>
-        <div class="box">
-          <div>
-            <a href="products.html">
-              <img src="assets/images/sleep1.jpg" />
-            </a>
-          </div>
-          <div>
-            <a href="products.html">
-              <img src="assets/images/sleep2.jpg" />
-            </a>
-          </div>
-          <div>
-            <a href="products.html">
-              <img src="assets/images/sleep3.jpg" />
-            </a>
-          </div>
-          <div>
-            <a href="products.html">
-              <img src="assets/images/sleep4.jpg" />
-            </a>
-          </div>
-        </div>
-      </selection>
+      <section id="products"></section>
     </main>
   </body>
 </html>
