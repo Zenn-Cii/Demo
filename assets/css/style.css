@@ -5,14 +5,15 @@
   --width-logo: 100px;
   --width-full: 100%; /* Chiều rộng bằng phần tử cha */
   --width-box: 420px; /* Chiều rộng tối đa box4 */
-  --width-input-email: 250px; /* Chiều rộng email */
+  --width-input: 300px;
+  --width-input-email: 516px; /* Chiều rộng email */
 
   /* 2. HEIGHT - CHIỀU CAO */
 
   --height-hero: 800px; /* Chiều cao các banner Parallax */
   --height-banner: 400px; /* Chiều cao banner4 */
   --height-full: 100%; /* Chiều cao bằng phần tử cha */
-  --height-input-email: 40px; /* Chiều cao email */
+  --height-input: 35px; /* Chiều cao email */
 
   /* 3. COLOR - MÀU SẮC */
 
@@ -32,7 +33,7 @@
 
   --spacing-1: 1px; /* Gap box, box2, box3 */
   --spacing-gap: 10px; /* Gap header-content */
-  --spacing-15: 15px; /* Margin nav, container, button */
+  --spacing-10: 10px; /* Margin nav, container, button */
   --spacing-top: 20px; /* Top header, header-content, filter-area, heading */
   --spacing-button: 25px; /* Padding ngang button */
   --spacing-n-box4: 42px; /* Padding ngang box4 */
@@ -42,7 +43,7 @@
 
   /* 6. BORDER - ĐƯỜNG VIỀN */
 
-  --border-radius: 5px; /* Bo góc button */
+  --border-radius: 0px; /* Bo góc button */
   --border-dotted: 1px dotted var(--color-gray); /* Viền box, box2 */
 }
 
@@ -86,9 +87,9 @@ header {
 }
 
 .header-content img {
-  width: 80px;
+  width: 120px;
   height: auto;
-  max-height: 60px;
+  max-height: 90px;
   object-fit: contain;
   display: block;
 }
@@ -204,12 +205,16 @@ header {
   display: flex;
   background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/white-car-traveling-near-trees-during-daytime-24698_1200x.jpg?v=1614818519");
   height: var(--height-banner);
+  margin-top: 55px;
   background-position: center;
   background-size: cover;
   align-items: center;
   .box4 {
+    text-align: left;
+    font: inherit;
     width: var(--width-full);
     max-width: var(--width-box);
+    margin-left: 40px;
     background-color: var(--color-white);
     padding: var(--spacing-n-box4) var(--spacing-d-box4);
   }
@@ -218,26 +223,36 @@ header {
 .container {
   text-align: center;
   font-size: var(--font-size-main);
-  margin-top: var(--spacing-15);
+  margin-top: var(--spacing-10);
 }
-
+.container h3 {
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
 .logo {
   text-align: left;
 }
 
 .nav menu {
-  margin-top: var(--spacing-15);
+  margin-top: var(--spacing-10);
 
   .a {
     color: var(--color-white);
     text-decoration: none;
-    margin: var(--spacing-15);
+    margin: var(--spacing-10);
   }
 }
 
-.nav input[type="email"] {
+.nav-e input[type="email"] {
   width: var(--width-input-email);
-  height: var(--height-input-email);
+  height: var(--height-input);
+  padding: 10px;
+  font-size: var(--font-size-button);
+}
+
+.nav-t input[type="text"] {
+  width: var(--width-input);
+  height: var(--height-input);
   padding: 10px;
   font-size: var(--font-size-button);
 }
@@ -248,17 +263,20 @@ main {
 }
 
 h1 {
+  text-transform: uppercase;
   color: var(--color-white);
   margin-bottom: var(--spacing-top);
 }
 
 h2 {
+  text-transform: uppercase;
   color: var(--color-black);
   text-decoration: none;
   margin-bottom: var(--spacing-top);
 }
 
 h3 {
+  text-transform: uppercase;
   color: var(--color-black);
   text-decoration: none;
   margin-bottom: var(--spacing-top);
@@ -268,8 +286,8 @@ button {
   background: var(--color-green);
   color: var(--color-white);
   border: none;
-  padding: var(--spacing-15) var(--spacing-button);
-  margin-top: var(--spacing-15);
+  padding: var(--spacing-10) var(--spacing-button);
+  margin-top: var(--spacing-10);
   cursor: pointer;
   border-radius: var(--border-radius);
   font-size: var(--font-size-button);
@@ -328,6 +346,7 @@ button {
   width: var(--width-full);
   display: flex;
   column-gap: var(--spacing-1);
+  background-image: linear-gradient(to bottom, rgb(179, 178, 178), white);
 }
 
 .box3 > * {
@@ -342,10 +361,11 @@ button {
 }
 
 .box3 p {
-  margin-top: 12px;
-  font-size: var(--spacing-top);
-  font-weight: bold;
-  letter-spacing: 2px;
+  text-align: left;
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: sans-serif;
+  letter-spacing: 0.5px;
 }
 
 .connect {
@@ -353,4 +373,63 @@ button {
   width: var(--width-full);
   text-align: center;
   padding: 45px 20px 60px;
+}
+
+.contact {
+  display: grid;
+  height: var(--height-banner);
+  grid-template-columns: 19fr 38fr;
+  grid-template-areas: "follow content";
+  gap: 3px;
+  background-color: var(--color-cream);
+  padding: 30px;
+  .contact div {
+    background-color: white;
+    padding: 10px;
+  }
+  .contact div.follow {
+    /* grid-area: follow; */
+    justify-content: start;
+  }
+  .contact div.content {
+    grid-area: content;
+  }
+  .form .nav-t {
+    display: grid;
+    /* grid-template-areas: "fname lname"; */
+    grid-template-columns: 320px 322px;
+    gap: 10px;
+    /* padding: 30px; */
+  }
+  .form .nav-e {
+    display: grid;
+    grid-template-columns: 705px;
+  }
+}
+.follow {
+  text-align: left;
+}
+.follow {
+}
+.follow h6 {
+  display: inline-block;
+  padding: var(--spacing-gap);
+  font-size: 25px;
+}
+.follow p {
+  margin-left: 10px;
+  margin-top: 10px;
+  font-size: 20px;
+}
+.content {
+  text-align: left;
+}
+.content a {
+  display: inline-block;
+  padding: var(--spacing-gap);
+  margin-bottom: 25px;
+}
+.content p {
+  margin: 10px;
+  font-size: 20px;
 }
