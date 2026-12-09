@@ -19,9 +19,10 @@
 
   --color-white: #ffffff; /* Màu chữ header, h1, background body, box4 */
   --color-black: #000000; /* Màu chữ h2, h3, parallax-lastmid */
-  --color-green: #0a5a15; /* Màu nền button */
+  --color-button: #596d40; /* Màu nền button */
   --color-gray: #949393; /* Màu đường viền box, box2 */
   --color-cream: #ebe7ce;
+  --color-creams: rgb(230, 228, 214);
 
   /* 4. FONT - PHÔNG CHỮ */
 
@@ -34,6 +35,7 @@
   --spacing-1: 1px; /* Gap box, box2, box3 */
   --spacing-gap: 10px; /* Gap header-content */
   --spacing-10: 10px; /* Margin nav, container, button */
+  --spacing-15: 15px;
   --spacing-top: 20px; /* Top header, header-content, filter-area, heading */
   --spacing-button: 25px; /* Padding ngang button */
   --spacing-n-box4: 42px; /* Padding ngang box4 */
@@ -105,7 +107,7 @@ header {
 .nav-menu .a {
   color: var(--color-white);
   text-decoration: none;
-  font-size: 15px;
+  font-size: var(--spacing-15);
   font-weight: bold;
   white-space: nowrap;
 }
@@ -124,7 +126,7 @@ header {
 .filter-area .nav {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: var(--spacing-15);
 }
 
 .filter-area .a {
@@ -173,6 +175,7 @@ header {
   }
   background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/noah-silliman-01Qqkfz-ck8-unsplash_2048x.jpg?v=1614818814");
   height: var(--height-hero);
+  margin-bottom: var(--spacing-15);
   background-attachment: fixed;
   background-position: center;
   background-repeat: no-repeat;
@@ -187,14 +190,29 @@ header {
     justify-content: center;
     align-items: center;
     text-align: center;
-    height: var(--height-full);
+    height: 100%;
+  }
+  .banner3 h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    max-width: 850px;
+    width: 80%;
+  }
+  .banner3 button {
+    background-color: var(--color-button);
+    padding: 15px 50px;
+  }
+  .banner3 .a {
+    color: var(--color-white);
+    font-size: 14px;
+    text-decoration: none;
   }
 
   width: var(--width-full);
   background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/aerial-photography-of-a-mountain-640809_2000x.jpg?v=1614818816");
 
   background-attachment: fixed;
-  height: var(--height-hero);
+  height: 600px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -203,6 +221,7 @@ header {
 
 .banner4 {
   display: flex;
+  justify-content: left;
   background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/white-car-traveling-near-trees-during-daytime-24698_1200x.jpg?v=1614818519");
   height: var(--height-banner);
   margin-top: 55px;
@@ -213,10 +232,24 @@ header {
     text-align: left;
     font: inherit;
     width: var(--width-full);
-    max-width: var(--width-box);
+    max-width: 340px;
     margin-left: 40px;
     background-color: var(--color-white);
-    padding: var(--spacing-n-box4) var(--spacing-d-box4);
+    padding: 28px 36px 48px;
+    .note {
+      font-style: italic;
+      margin-top: 8px;
+    }
+    .hours {
+      margin-top: 20px;
+    }
+  }
+  .box4 h2 {
+    font-size: 24px;
+  }
+  .box4 p {
+    font-size: 13px;
+    line-height: 1.9;
   }
 }
 
@@ -225,6 +258,30 @@ header {
   font-size: var(--font-size-main);
   margin-top: var(--spacing-10);
 }
+
+.featured-intro {
+  padding: 45px 36px;
+  .box {
+    border: none;
+    column-gap: 18px;
+    margin-top: 98px;
+  }
+  .box img {
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+}
+
+.featured-intro h2 {
+  font-size: 26px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.featured-intro > p {
+  line-height: 1.8em;
+}
+
 .container h3 {
   margin-top: 25px;
   margin-bottom: 25px;
@@ -283,7 +340,7 @@ h3 {
 }
 
 button {
-  background: var(--color-green);
+  background: var(--color-button);
   color: var(--color-white);
   border: none;
   padding: var(--spacing-10) var(--spacing-button);
@@ -318,28 +375,65 @@ button {
   letter-spacing: 2px;
 }
 
+.title {
+  font-size: 24px;
+  letter-spacing: 1px;
+  margin: 30px 0 0;
+}
+
+.title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.title::after {
+  background-color: var(--color-black);
+  content: "";
+  display: block;
+  height: 2px;
+  margin: 28px auto 0;
+  width: 100px;
+}
+
 .box2 {
-  width: var(--width-full);
   display: flex;
   flex-wrap: wrap;
-  column-gap: var(--spacing-1);
-  border: var(--border-dotted);
+  gap: 18px;
+  justify-content: center;
+  margin: 30px auto 0;
+  max-width: 1100px;
+  padding-bottom: 30px;
+  width: var(--width-full);
+  .product-name {
+    font-size: 15px;
+    letter-spacing: 0;
+    margin-top: 12px;
+  }
+  .price {
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 0;
+    margin-top: 8px;
+  }
 }
 
 .box2 > * {
-  flex: 0.5;
+  flex: 1 1 0;
+  min-width: 0;
+  text-align: center;
+}
+
+.box2 a {
+  display: block;
 }
 
 .box2 img {
+  aspect-ratio: 1;
   display: block;
+  margin: 0 auto;
+  max-width: 250px;
+  object-fit: contain;
   width: 100%;
-}
-
-.box2 p {
-  margin-top: 12px;
-  font-size: var(--spacing-top);
-  font-weight: bold;
-  letter-spacing: 2px;
 }
 
 .box3 {
@@ -368,8 +462,42 @@ button {
   letter-spacing: 0.5px;
 }
 
+.stories {
+  background-color: var(--color-white);
+  margin-top: 0;
+  padding: 45px 0 0;
+  .stories-title {
+    font-size: 24px;
+    letter-spacing: 1px;
+    margin: 0;
+  }
+  .stories-title a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .stories-title::after {
+    background-color: var(--color-black);
+    content: "";
+    display: block;
+    height: 2px;
+    margin: 25px auto 0;
+    width: 100px;
+  }
+  .box3 {
+    background: none;
+    column-gap: 18px;
+    margin: 35px auto 0;
+    max-width: 1100px;
+  }
+  .box3 > * {
+    flex: 1;
+  }
+}
+
 .connect {
-  background-color: var(--color-cream);
+  background-color: var(--color-creams);
+  margin-top: 55px;
+  font-size: 15px;
   width: var(--width-full);
   text-align: center;
   padding: 45px 20px 60px;
@@ -387,39 +515,32 @@ button {
     background-color: white;
     padding: 10px;
   }
-  .contact div.follow {
-    /* grid-area: follow; */
-    justify-content: start;
-  }
-  .contact div.content {
-    grid-area: content;
-  }
+
   .form .nav-t {
     display: grid;
-    /* grid-template-areas: "fname lname"; */
     grid-template-columns: 320px 322px;
     gap: 10px;
-    /* padding: 30px; */
+    margin-left: var(--spacing-10);
   }
   .form .nav-e {
     display: grid;
     grid-template-columns: 705px;
+    margin-left: var(--spacing-10);
   }
 }
 .follow {
   text-align: left;
 }
-.follow {
-}
 .follow h6 {
   display: inline-block;
+  margin-top: -7px;
   padding: var(--spacing-gap);
   font-size: 25px;
 }
 .follow p {
-  margin-left: 10px;
-  margin-top: 10px;
-  font-size: 20px;
+  margin-left: var(--spacing-10);
+  margin-top: var(--spacing-10);
+  font-size: 12px;
 }
 .content {
   text-align: left;
@@ -431,5 +552,5 @@ button {
 }
 .content p {
   margin: 10px;
-  font-size: 20px;
+  font-size: 12px;
 }

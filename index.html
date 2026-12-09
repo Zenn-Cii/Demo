@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
   </head>
   <body>
     <!-- header -->
@@ -39,30 +40,37 @@
     <!-- Banner -->
     <section class="banner" id="home">
       <div class="container">
-        <h2><strong>Explore the latest</strong></h2>
-        <p>
-          Get outside and gear up for the season. Whether you're planning a
-          family camping trip or hitting the trails solo, we've got you covered
-          with everything you'll need for good times and adventures ahead.
-        </p>
-        <div class="box">
-          <div>
-            <a href="products.html"><img src="assets/images/clothing.jpg" /></a>
-            <p><strong>CLOTHING</strong></p>
-          </div>
-          <div>
-            <a href="products.html"><img src="assets/images/tents.jpg" /></a>
-            <p><strong>TENTS</strong></p>
-          </div>
-          <div>
-            <a href="products.html"><img src="assets/images/cookware.jpg" /></a>
-            <p><strong>COOKWARE</strong></p>
+        <div class="featured-intro">
+          <h2><strong>Explore the latest</strong></h2>
+          <p>
+            Get outside and gear up for the season. Whether you're planning a
+            family camping trip or hitting the trails solo, we've got you
+            covered with everything you'll need for good times and adventures
+            ahead.
+          </p>
+          <div class="box">
+            <div>
+              <a href="products.html"
+                ><img src="assets/images/clothing.jpg"
+              /></a>
+              <p><strong>CLOTHING</strong></p>
+            </div>
+            <div>
+              <a href="products.html"><img src="assets/images/tents.jpg" /></a>
+              <p><strong>TENTS</strong></p>
+            </div>
+            <div>
+              <a href="products.html"
+                ><img src="assets/images/cookware.jpg"
+              /></a>
+              <p><strong>COOKWARE</strong></p>
+            </div>
           </div>
         </div>
         <div class="connect">
-          <h2>Connect with us</h2>
+          <h2><strong>Connect with us</strong></h2>
           <p>Be the first to hear about new products and community events.</p>
-          <nav class="nav">
+          <nav class="nav-e">
             <form action="connect">
               <input type="email" placeholder="Email address" />
               <button>Sign Up</button>
@@ -91,20 +99,24 @@
         </h2>
         <div class="box2">
           <div>
-            <a href="products.html"><img src="assets/images/sleep1.jpg" /></a
-            ><br />Sea to Summit Flame II<br />$300.00
+            <a href="products.html"><img src="assets/images/sleep1.jpg" /></a>
+            <p class="product-name">Sea to Summit Flame II</p>
+            <p class="price">$300.00</p>
           </div>
           <div>
             <a href="products.html"> <img src="assets/images/sleep2.jpg" /></a>
-            <br />Sea to Summit Flame I<br />Sold Out
+            <p class="product-name">Sea to Summit Flame I</p>
+            <p class="price">Sold Out</p>
           </div>
           <div>
-            <a href="products.html"> <img src="assets/images/sleep3.jpg" /> </a
-            ><br />Sea to Summit Ascent III<br />$450.00
+            <a href="products.html"> <img src="assets/images/sleep3.jpg" /> </a>
+            <p class="product-name">Sea to Summit Ascent III</p>
+            <p class="price">$450.00</p>
           </div>
           <div>
-            <a href="products.html"> <img src="assets/images/sleep4.jpg" /> </a
-            ><br />Sea to Summit Altitude II<br />$400.00
+            <a href="products.html"> <img src="assets/images/sleep4.jpg" /> </a>
+            <p class="product-name">Sea to Summit Altitude II</p>
+            <p class="price">$400.00</p>
           </div>
         </div>
       </div>
@@ -123,93 +135,93 @@
             </button>
           </nav>
         </div>
-        <div class="container">
-          <h3>
-            <strong><a href="products.html">Latesr stories</a></strong>
-          </h3>
-          <div class="box3">
-            <div>
-              <a href="products.html"><img src="assets/images/phto1.jpg" /></a>
-              <h3>Our hiking and camping tips</h3>
-              <p>june 03,2020</p>
-              <p>
-                Whether you're a newbie or a seasoned pro, our team's compiled a
-                list of advice based on their own experiences outdoors.
-              </p>
-            </div>
-            <div>
-              <a href="products.html"><img src="assets/images/phto2.jpg" /></a>
-              <h3>Introducing gear rentals</h3>
-              <p>june 03,2020</p>
-              <p>
-                For those looking to try out a new activity or test out new
-                equipment before making a commitment or breaking the bank.
-              </p>
-            </div>
-            <div>
-              <a href="products.html"><img src="assets/images/phto3.jpg" /> </a>
-              <h3>7 way to rock camfire cooking</h3>
-              <p>june 03,2020</p>
-              <p>
-                Not a grill master? No sweat! You don't have to be in order to
-                cook for yourself while out on your latest adventure.
-              </p>
-            </div>
+      </section>
+      <div class="container stories">
+        <h3 class="stories-title">
+          <strong><a href="products.html">Latest stories</a></strong>
+        </h3>
+        <div class="box3">
+          <div>
+            <a href="products.html"><img src="assets/images/phto1.jpg" /></a>
+            <h3>Our hiking and camping tips</h3>
+            <p>june 03,2020</p>
+            <p>
+              Whether you're a newbie or a seasoned pro, our team's compiled a
+              list of advice based on their own experiences outdoors.
+            </p>
           </div>
-          <div class="banner4">
-            <div class="pickup-container">
-              <div class="box4">
-                <h2><strong>Stoping by?</strong></h2>
-                <p>
-                  Please note, we are currently only open for curbside pickup.
-                </p>
-                <div class="hours">
-                  <p>Mon - Fri, 12 - 6pm</p>
-                  <p>Saturday, 10am - 2pm</p>
-                </div>
-                <p class="note">Or by appointment</p>
-              </div>
-            </div>
+          <div>
+            <a href="products.html"><img src="assets/images/phto2.jpg" /></a>
+            <h3>Introducing gear rentals</h3>
+            <p>june 03,2020</p>
+            <p>
+              For those looking to try out a new activity or test out new
+              equipment before making a commitment or breaking the bank.
+            </p>
           </div>
-          <div class="contact">
-            <div class="follow">
-              <h6><strong>FOLLOW</strong></h6>
-              <p><a href="#">Facebook</a></p>
+          <div>
+            <a href="products.html"><img src="assets/images/phto3.jpg" /> </a>
+            <h3>7 way to rock camfire cooking</h3>
+            <p>june 03,2020</p>
+            <p>
+              Not a grill master? No sweat! You don't have to be in order to
+              cook for yourself while out on your latest adventure.
+            </p>
+          </div>
+        </div>
+        <div class="banner4">
+          <div class="pickup-container">
+            <div class="box4">
+              <h2><strong>Stopping by?</strong></h2>
               <p>
-                This is a demo shop for the Parallax Shopify theme. Products
-                shown are courtesy of Rock + Run and Oberlo.
+                Please note, we are currently only open for curbside pickup.
               </p>
-            </div>
-            <div class="content">
-              <strong><a href="#">OUR STORY</a></strong>
-              <strong><a href="#">CONTACT US</a></strong>
-              <strong><a href="#">SEARCH</a></strong>
-              <p>
-                Sign up or our newsletter below to keep in touch with our
-                community
-              </p>
-              <div class="form">
-                <nav class="nav-t">
-                  <div class="fname">
-                    <input type="text" placeholder="First name" />
-                  </div>
-                  <div class="lname">
-                    <input type="text" placeholder="Last name" />
-                  </div>
-                </nav>
-                <nav class="nav-e">
-                  <div class="email-address">
-                    <input type="email" placeholder="Email address" />
-                    <button>Sign Up</button>
-                  </div>
-                </nav>
-                <p>© 2026 Parallax Theme Aspen.</p>
-                <p>Powered by Shopify</p>
+              <div class="hours">
+                <p>Mon - Fri, 12 - 6pm</p>
+                <p>Saturday, 10am - 2pm</p>
               </div>
+              <p class="note">Or by appointment</p>
             </div>
           </div>
         </div>
-      </section>
+        <div class="contact">
+          <div class="follow">
+            <h6><strong>FOLLOW</strong></h6>
+            <p><a href="#">Facebook</a></p>
+            <p>
+              This is a demo shop for the Parallax Shopify theme. Products shown
+              are courtesy of Rock + Run and Oberlo.
+            </p>
+          </div>
+          <div class="content">
+            <strong><a href="#">OUR STORY</a></strong>
+            <strong><a href="#">CONTACT US</a></strong>
+            <strong><a href="#">SEARCH</a></strong>
+            <p>
+              Sign up or our newsletter below to keep in touch with our
+              community
+            </p>
+            <div class="form">
+              <nav class="nav-t">
+                <div class="fname">
+                  <input type="text" placeholder="First name" />
+                </div>
+                <div class="lname">
+                  <input type="text" placeholder="Last name" />
+                </div>
+              </nav>
+              <nav class="nav-e">
+                <div class="email-address">
+                  <input type="email" placeholder="Email address" />
+                  <button>Sign Up</button>
+                </div>
+              </nav>
+              <p>© 2026 Parallax Theme Aspen.</p>
+              <p>Powered by Shopify</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
     <!-- Products -->
     <main class="banner-2">
