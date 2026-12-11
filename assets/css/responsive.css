@@ -3,6 +3,23 @@
   body {
     width: 100%;
   }
+  .header-content {
+    width: 100%;
+    margin-left: -10px;
+    img {
+      margin-left: -40px;
+    }
+    .nav-menu {
+      min-width: 0;
+      gap: 8px;
+      .a {
+        font-size: 10px;
+      }
+    }
+    .filter-area {
+      font-size: 10px;
+    }
+  }
   .parallax-hero {
     height: 420px;
     background-attachment: scroll;
