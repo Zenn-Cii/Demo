@@ -172,6 +172,11 @@ header {
     align-items: center;
     text-align: center;
     height: var(--height-full);
+    .a {
+      color: var(--color-white);
+      font-size: 14px;
+      text-decoration: none;
+    }
   }
   background-image: url("https://parallax-theme-aspen.myshopify.com/cdn/shop/files/noah-silliman-01Qqkfz-ck8-unsplash_2048x.jpg?v=1614818814");
   height: var(--height-hero);
@@ -548,6 +553,8 @@ button {
 .content a {
   display: inline-block;
   padding: var(--spacing-gap);
+  color: var(--color-black);
+  text-decoration: none;
   margin-bottom: 25px;
 }
 .content p {
