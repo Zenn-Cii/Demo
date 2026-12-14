@@ -21,8 +21,8 @@
   --color-black: #000000; /* Màu chữ h2, h3, parallax-lastmid */
   --color-button: #596d40; /* Màu nền button */
   --color-gray: #949393; /* Màu đường viền box, box2 */
-  --color-cream: #ebe7ce;
-  --color-creams: rgb(230, 228, 214);
+  --color-cream: #c4ba8f;
+  --color-creams: #ebe7ce;
 
   /* 4. FONT - PHÔNG CHỮ */
 
@@ -95,7 +95,12 @@ header {
   object-fit: contain;
   display: block;
 }
-
+.nav {
+  a {
+    color: var(--color-white);
+    text-decoration: none;
+  }
+}
 .nav-menu {
   display: flex;
   align-items: center;
@@ -293,16 +298,6 @@ header {
 }
 .logo {
   text-align: left;
-}
-
-.nav menu {
-  margin-top: var(--spacing-10);
-
-  .a {
-    color: var(--color-white);
-    text-decoration: none;
-    margin: var(--spacing-10);
-  }
 }
 
 .nav-e input[type="email"] {
@@ -535,17 +530,27 @@ button {
 }
 .follow {
   text-align: left;
+  .row {
+    display: flex;
+    a {
+      color: var(--color-white);
+      text-decoration: none;
+      margin-left: 10px;
+    }
+  }
 }
 .follow h6 {
   display: inline-block;
   margin-top: -7px;
+  color: var(--color-white);
   padding: var(--spacing-gap);
   font-size: 25px;
 }
 .follow p {
+  color: var(--color-white);
   margin-left: var(--spacing-10);
   margin-top: var(--spacing-10);
-  font-size: 12px;
+  font-size: 10px;
 }
 .content {
   text-align: left;
@@ -553,11 +558,12 @@ button {
 .content a {
   display: inline-block;
   padding: var(--spacing-gap);
-  color: var(--color-black);
+  color: var(--color-white);
   text-decoration: none;
   margin-bottom: 25px;
 }
 .content p {
+  color: var(--color-white);
   margin: 10px;
-  font-size: 12px;
+  font-size: 10px;
 }
